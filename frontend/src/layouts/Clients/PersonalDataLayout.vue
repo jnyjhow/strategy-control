@@ -1,7 +1,7 @@
 <template>
   <q-form class="PersonalDataLayout">
-    <div class="row">
-      <label-form className="col row" textLabel="Foto (Avatar)">
+    <div class="row justify-around">
+      <label-form className="col-auto row" textLabel="Foto (Avatar)">
         <div class="col">
           <q-btn
             label=""
@@ -373,7 +373,7 @@
         />
       </label-form>
 
-      <label-form className="col" textLabel="RG (formatação)">
+      <!-- <label-form className="col" textLabel="RG (formatação)">
         <q-input
           outlined
           hint="Formato: 00.000.000-0"
@@ -382,7 +382,7 @@
           placeholder="00.000.000-0"
           mask="##.###.###-#"
         />
-      </label-form>
+      </label-form> -->
 
       <label-form className="col" textLabel="CNH (formatação)">
         <q-input
